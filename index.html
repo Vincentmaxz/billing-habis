@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BILLING HABIS! — One Hour at the Warnet: An Internet Nostalgia Machine, 1999–2016</title>
+<meta name="description" content="One paid hour in an Indonesian warnet (internet café): six eras, two internets per year — around the world and di warnet. Built for POIDH bounty #1585.">
+<link rel="canonical" href="https://vincentmaxz.github.io/billing-habis/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BILLING HABIS! — One Hour at the Warnet: An Internet Nostalgia Machine, 1999–2016">
+<meta property="og:description" content="PC 07 is free. The billing clock is running. Six eras, two internets per year. For POIDH bounty #1585.">
+<meta property="og:url" content="https://vincentmaxz.github.io/billing-habis/">
+<meta property="og:image" content="https://vincentmaxz.github.io/billing-habis/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A warnet booth with a CRT monitor, PC 07 sticker and billing timer. Text: BILLING HABIS! One Hour at the Warnet, 1999–2016. POIDH bounty 1585.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BILLING HABIS! — One Hour at the Warnet: An Internet Nostalgia Machine, 1999–2016">
+<meta name="twitter:description" content="One paid hour, six eras, two internets per year. For POIDH bounty #1585.">
+<meta name="twitter:image" content="https://vincentmaxz.github.io/billing-habis/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23f2c230'/%3E%3Ctext x='32' y='42' font-size='28' font-family='monospace' font-weight='bold' text-anchor='middle' fill='%23241d12'%3E07%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#era-heading">Skip to the eras</a>
+
+<header class="billing-bar">
+  <a class="brand" href="#top" aria-label="BILLING HABIS home">BILLING&nbsp;HABIS!</a>
+  <div class="timer-box" aria-label="Billing timer">
+    <span class="timer-label">Billing</span>
+    <span id="timer" role="timer">59:59</span>
+  </div>
+  <div class="stamp-count" aria-label="Stamps collected"><span id="stamp-count">0</span>/6 stempel</div>
+  <button id="mute-btn" class="bar-btn" type="button" aria-pressed="false">Sound on</button>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="page-title">
+    <div class="hero-copy">
+      <p class="kicker">POIDH bounty #1585 · internet nostalgia machine</p>
+      <h1 id="page-title">BILLING HABIS!<span>One Hour at the Warnet, 1999–2016</span></h1>
+      <p class="lede">A <strong>warnet</strong> is an Indonesian internet café where you rented a PC by the hour. PC&nbsp;07 is free, the operator just started your <em>billing</em> clock. GeoCities, mIRC and Friendster are here — seen from the booth. Six eras, and every year has two internets: <strong>around the world</strong> and <strong>di warnet</strong> (in the warnet).</p>
+      <div class="start-row">
+        <button id="start-btn" class="btn btn-primary" type="button">Mulai 1 Jam / Start Your Hour</button>
+        <button id="start-calm-btn" class="btn btn-equal" type="button">Mode santai / No timer</button>
+      </div>
+      <p class="trust-strip">No login · No trackers · MIT · Recreations, not screenshots</p>
+      <p class="hero-note">The booth is recreated. The history is sourced. Sound is synthesized and only starts when you press a button. <a href="#receipts">Receipts ↓</a> · <a href="https://poidh.xyz/base/bounty/1585" rel="noopener">POIDH bounty&nbsp;#1585</a></p>
+      <div class="start-row tour-row">
+        <button id="tour-btn" class="btn btn-ghost btn-small" type="button">90-second judge tour (4 stops)</button>
+        <button id="tour-next" class="btn btn-ghost btn-small" type="button" hidden>Next tour stop →</button>
+        <span id="tour-status" role="status"></span>
+      </div>
+      <div id="first-choice" class="first-choice" hidden>
+        <h2>Billing jalan. Kamu buka apa dulu?<span>Clock's running. What do you open first?</span></h2>
+        <div class="choice-grid" role="group" aria-label="First thing you open">
+          <button type="button" class="choice" data-era="1999"><strong>mIRC</strong><small>chat rooms, 1999</small></button>
+          <button type="button" class="choice" data-era="2003"><strong>Friendster</strong><small>testimonials, 2003</small></button>
+          <button type="button" class="choice" data-era="2005"><strong>Download lagu</strong><small>download a song, 2005</small></button>
+          <button type="button" class="choice" data-era="2008"><strong>Game LAN</strong><small>booth-to-booth, 2008</small></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="booth" id="booth" data-device="crt" aria-hidden="true">
+      <div class="neon">WARNET · PC 07</div>
+      <div class="wall-sticker sticker-price">1 JAM<br><strong>Rp3.000</strong></div>
+      <div class="wall-sticker sticker-night">PAKET<br>MALAM</div>
+      <div class="monitor">
+        <div class="screen">
+          <div class="screen-bar"><span id="screen-title">PC 07 — siap / ready</span><span class="screen-dots">● ● ●</span></div>
+          <div class="screen-body">
+            <p class="screen-big" id="screen-big">59:59</p>
+            <p class="screen-line" id="screen-line">Billing belum jalan. Duduk dulu.</p>
+            <p class="screen-line dim" id="screen-sub">The clock hasn't started. Take your seat.</p>
+          </div>
+        </div>
+        <div class="monitor-stand"></div>
+      </div>
+      <div class="desk">
+        <div class="keyboard"></div>
+        <div class="mouse"></div>
+        <div class="billing-paper">BILLING<br>PC 07<br><strong id="paper-time">59:59</strong></div>
+        <div class="pc-sticker">PC<br>07</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="expiry" class="expiry" hidden role="alert">
+    <strong>BILLING HABIS!</strong> Your hour is up — but nothing is deleted. Stamps, guestbook and card stay yours.
+    <button id="expiry-extend" class="btn btn-primary btn-small" type="button">Nambah billing / Add 15 min</button>
+  </div>
+
+  <nav class="era-pills" aria-label="Choose an era">
+    <button type="button" data-era="1999">1999</button>
+    <button type="button" data-era="2003">2003</button>
+    <button type="button" data-era="2005">2005</button>
+    <button type="button" data-era="2008">2008</button>
+    <button type="button" data-era="2012">2012</button>
+    <button type="button" data-era="2016">2016</button>
+  </nav>
+  <div class="ticker" aria-label="Timeline 1999 to 2016">
+    <span>1999 Kaskus + Napster</span><span>2003 Friendster + Ragnarok</span><span>2005 YouTube + voucher</span><span>2008 Facebook migration</span><span>2012 BBM PIN + Instagram Android</span><span>2016 Pokémon GO + Stories</span>
+  </div>
+
+  <section class="era" aria-labelledby="era-heading">
+    <div class="era-head">
+      <div>
+        <p class="era-kicker" id="era-kicker">Era 1 of 6 · CRT days</p>
+        <h2 id="era-heading" tabindex="-1">1999 — The modem sings</h2>
+        <p class="era-users" id="era-users"></p>
+      </div>
+      <div class="toggle" role="group" aria-label="Perspective">
+        <button type="button" id="view-world" aria-pressed="false">Around the world</button>
+        <button type="button" id="view-warnet" aria-pressed="true">Di warnet</button>
+      </div>
+    </div>
+
+    <p class="era-intro" id="era-intro"></p>
+    <p class="split-summary" id="split-summary"></p>
+    <div class="glance" id="glance" aria-label="Era at a glance"></div>
+    <p class="people-beat" id="people-beat"></p>
+
+    <div class="era-grid">
+      <article class="panel facts-panel" id="receipts">
+        <h3 id="facts-title">What was alive</h3>
+        <ul class="facts" id="facts"></ul>
+        <p class="fact-note">Labels matter: <span class="tag tag-release">released</span> is a launch date, <span class="tag tag-peak">culturally alive</span> is when the booth actually felt it. Every fact links to its source.</p>
+      </article>
+
+      <article class="panel play-panel">
+        <h3 id="play-title">Play the booth</h3>
+        <div id="play-area"></div>
+        <p class="play-status" id="play-status" role="status"></p>
+      </article>
+    </div>
+
+    <article class="panel quiz-panel">
+      <h3>Kasir asks <span class="quiz-sub">(the cashier's one question)</span></h3>
+      <p id="quiz-q"></p>
+      <div class="quiz-options" id="quiz-options" role="group" aria-label="Quiz answers"></div>
+      <p class="quiz-feedback" id="quiz-feedback" role="status"></p>
+    </article>
+
+    <div class="era-nav">
+      <button type="button" id="prev-era" class="btn btn-ghost">← Era before</button>
+      <button type="button" id="next-era" class="btn btn-primary">Next era →</button>
+    </div>
+  </section>
+
+  <section class="timer-panel panel" aria-labelledby="timer-heading">
+    <h2 id="timer-heading">Billing controls</h2>
+    <p>The timer is seasoning, never a punishment. Pause it, extend it (<em>nambah</em> = add time), or switch it off — progress is never deleted.</p>
+    <div class="timer-controls">
+      <button type="button" id="pause-btn" class="btn btn-ghost" aria-pressed="false">Pause</button>
+      <button type="button" id="extend-btn" class="btn btn-ghost">Nambah +15 min</button>
+      <button type="button" id="timer-off-btn" class="btn btn-ghost" aria-pressed="false">Matikan timer / Timer off</button>
+      <button type="button" id="motion-btn" class="btn btn-ghost" aria-pressed="false">Reduce motion</button>
+    </div>
+  </section>
+
+  <section class="member panel" aria-labelledby="member-heading">
+    <h2 id="member-heading">Kartu member / Member card</h2>
+    <p id="member-status">Finish each era's booth game to collect its stamp. Six stamps = one full hour, 1999–2016.</p>
+    <div class="stamp-grid" id="stamp-grid"></div>
+    <label class="member-name">Nama di kartu / Name on card
+      <input id="member-name" maxlength="24" autocomplete="off" placeholder="Anak PC 07">
+    </label>
+    <p class="member-no" id="member-no"></p>
+    <div class="member-actions">
+      <button type="button" id="download-card" class="btn btn-primary">Download member card PNG (portrait)</button>
+      <button type="button" id="download-card-wide" class="btn btn-ghost">Download 1200×630 card</button>
+      <a id="card-fallback" class="btn btn-ghost" hidden download="billing-habis-member-card.png">Save the PNG</a>
+    </div>
+    <p class="end-line" id="end-line" role="status"></p>
+  </section>
+
+  <section class="guestbook panel" aria-labelledby="guest-heading">
+    <h2 id="guest-heading">Buku tamu kasir / Cashier's guestbook</h2>
+    <p>Leave a line like the paper book by the till. Entries are stored <strong>only on this device</strong> (localStorage) — nothing is uploaded.</p>
+    <form id="guest-form">
+      <label>Nama / Name <input id="guest-name" name="name" maxlength="24" autocomplete="off" placeholder="Anak PC 07"></label>
+      <label>Pesan / Message <input id="guest-msg" name="message" maxlength="90" autocomplete="off" placeholder="Nambah sejam lagi, Bang!"></label>
+      <button type="submit" class="btn btn-primary">Sign the book</button>
+    </form>
+    <ul class="guest-list" id="guest-list"></ul>
+    <button type="button" id="guest-clear" class="btn btn-ghost btn-small">Clear guestbook &amp; local data</button>
+  </section>
+
+  <section class="glossary panel" aria-labelledby="gloss-heading">
+    <h2 id="gloss-heading">Kata warnet / Warnet words</h2>
+    <dl>
+      <div><dt>warnet</dt><dd>internet café, from <em>warung internet</em></dd></div>
+      <div><dt>billing</dt><dd>the paid clock on your PC; when it ends, the operator calls out</dd></div>
+      <div><dt>nambah</dt><dd>to extend your time — “Nambah sejam, Bang!”</dd></div>
+      <div><dt>paket malam</dt><dd>the cheap night package, commonly late evening to morning</dd></div>
+      <div><dt>sundul</dt><dd>to bump a forum thread back to the top</dd></div>
+      <div><dt>kasir</dt><dd>the cashier/operator who ran the billing desk</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer>
+  <p><strong>BILLING HABIS!</strong> — an original, unofficial nostalgia reconstruction. Brand names are mentioned nominatively; all artwork, dialogue and sounds are original or synthesized. No logos, screenshots, memes or music were copied.</p>
+  <p>Built for <a href="https://poidh.xyz/base/bounty/1585" rel="noopener">POIDH bounty #1585</a>. The web itself was given away in 1993 — <a href="https://home.cern/science/computing/the-birth-of-the-web/licensing-web" rel="noopener">CERN's licensing story</a>. Historical facts link to their sources in each era; full list in the README.</p>
+</footer>
+
+<p class="sr-only" id="announcer" aria-live="polite"></p>
+<script src="app.js"></script>
+</body>
+</html>
